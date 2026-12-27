@@ -19,6 +19,11 @@ Welcome to view my projects! Ideally, each project is named after a _bird_.
         <th>Date</th>
     </tr>
     <tr>
+        <td><a href="https://github.com/FrankYang0610/hopflight">HopFlight</a></td>
+        <td>N/A</td>
+        <td>Nov 2026</td>
+    </tr>
+    <tr>
         <td><a href="https://github.com/FrankYang0610/link-state-routing">Link State Routing</a>, Project Sparrowhawk</td>
         <td><a href="https://en.wikipedia.org/wiki/Eurasian_sparrowhawk">Eurasian sparrowhawk (<i>Accipiter nisus</i>)</a></td>
         <td>Apr 2026</td>
