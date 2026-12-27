@@ -61,7 +61,7 @@ Welcome to view my projects! Ideally, each project is named after a _bird_.
     <tr>
         <td><a href="https://github.com/FrankYang0610/project-consensus">Project Consensus</a></td>
         <td>N/A</td>
-        <td>Spet 2025</td>
+        <td>Sept 2025</td>
     </tr>
     <tr>
         <td><a href="https://github.com/FrankYang0610/Multi-Threaded-Web-Server">Multi-Threaded Web Server</a>, Project Red-Crowned Crane</td>
