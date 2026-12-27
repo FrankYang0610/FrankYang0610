@@ -10,6 +10,8 @@ My interests include programming language design and software verification.
 
 Welcome to view my projects! Ideally, each project is named after a _bird_.
 
+> As everyone knows, with AI coding agents on the rise, we *vibe code* now. I've built quite a few vibe-coded projects too (since late 2026). Most of them are just experiments or for fun, so none of them is named after a bird -- birds are reserved for serious projects.
+
 <table>
     <tr>
         <th>Project Name</th>
